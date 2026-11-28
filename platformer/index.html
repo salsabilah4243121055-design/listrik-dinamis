@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#8fd0f0"><title>Petualangan Listrik Dinamis</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<section id="login" class="scr on"><div class="wrap center-col">
+  <div class="logo"><svg class="rn" viewBox="0 0 60 84" width="64" height="90" aria-hidden="true"><rect class="l1" x="20" y="52" width="9" height="28" rx="4.5" fill="#1b2f6b"/><rect class="l2" x="32" y="52" width="9" height="28" rx="4.5" fill="#24408f"/><rect x="16" y="30" width="28" height="28" rx="9" fill="#d71f1f"/><path d="M32 33l-7 12h6l-3 9 9-13h-6z" fill="#ffd23f"/><circle cx="30" cy="19" r="12" fill="#ffcf9f"/><path d="M17 18a13 13 0 0 1 26 0z" fill="#ffd23f"/><rect x="14" y="16" width="32" height="5" rx="2.5" fill="#e0a800"/><circle cx="36" cy="24" r="2" fill="#12303a"/></svg><h1>Petualangan<br>Listrik Dinamis</h1></div>
+  <div class="card"><h3>Masuk</h3><label for="nm">Nama</label><input id="nm" type="text" maxlength="30" placeholder="Nama lengkap" autocomplete="off"><label for="kl">Kelas</label><input id="kl" type="text" maxlength="12" placeholder="Contoh: IX-A" autocomplete="off"><button class="btn" id="go">Mulai bermain</button></div>
+  <div class="card" id="old" style="display:none"><h3>Lanjutkan sebagai</h3><div id="ol"></div></div>
+  <button class="back" id="gr">👩‍🏫 Laman Guru</button>
+</div></section>
+<section id="rekap" class="scr"><div class="wrap" id="rk"></div></section>
+<section id="guru" class="scr"><div class="wrap" id="gk"></div></section>
+<section id="menu" class="scr">
+  <div class="logo"><svg class="rn" viewBox="0 0 60 84" width="64" height="90" aria-hidden="true"><rect class="l1" x="20" y="52" width="9" height="28" rx="4.5" fill="#1b2f6b"/><rect class="l2" x="32" y="52" width="9" height="28" rx="4.5" fill="#24408f"/><rect x="16" y="30" width="28" height="28" rx="9" fill="#d71f1f"/><path d="M32 33l-7 12h6l-3 9 9-13h-6z" fill="#ffd23f"/><circle cx="30" cy="19" r="12" fill="#ffcf9f"/><path d="M17 18a13 13 0 0 1 26 0z" fill="#ffd23f"/><rect x="14" y="16" width="32" height="5" rx="2.5" fill="#e0a800"/><circle cx="36" cy="24" r="2" fill="#12303a"/></svg><h1>Petualangan<br>Listrik Dinamis</h1></div>
+  <p class="lead">Larikan si teknisi listrik, kumpulkan cincin, injak percikan nakal, dan selesaikan misi listrik di setiap level.</p>
+  <h3 id="hi" class="hi"></h3><button class="btn" id="play">▶ Main</button><button class="btn alt" id="rkb">📊 Rekap nilaiku</button><button class="btn ghost" id="how">Cara bermain</button><button class="btn ghost" id="lo">Ganti pengguna</button>
+  <div class="floor"></div>
+</section>
+<section id="levels" class="scr"><div class="wrap"><button class="back" id="bm">◀ Menu</button><button class="back" id="rk3">📊 Rekap</button><h2>Pilih level</h2><div id="ll"></div></div></section>
+<section id="game" class="scr">
+  <div id="stage"><canvas id="cv" width="360" height="270"></canvas>
+    <div id="hud"><div class="hb l"><span class="bl"></span>×<b id="lv">3</b><span id="rs"></span></div><div class="hb r"><b id="sc2">0000000</b><button id="ps" aria-label="Jeda">❚❚</button></div></div>
+    <div id="ctl"><div><button id="bl" aria-label="Kiri">◀</button><button id="br" aria-label="Kanan">▶</button></div><button id="bj" aria-label="Lompat">▲</button></div>
+  </div>
+  <div id="mis"></div><p id="hint">Ikuti panah hijau ▼ ke stasiun materi, kuis, dan simulasi, lalu masuk ke pintu 🏁. Injak ⚡ percikan untuk mengalahkannya!</p>
+  <button class="back" id="bk">◀ Peta level</button>
+</section>
+<div id="modal"></div><div id="toast"></div>
+<script src="content.js"></script><script src="content-plus.js"></script><script src="ui.js"></script><script src="game.js"></script><script src="akun.js"></script>
+</body></html>
