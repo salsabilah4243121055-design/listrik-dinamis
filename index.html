@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5b4bff">
+  <meta name="description" content="ELECTRO QUEST: belajar listrik arus searah dengan materi, game, dan lencana.">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+
+  <title>ELECTRO QUEST - Belajar Listrik Dinamis</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div id="login" class="login" hidden></div>
+
+  <div id="app" hidden>
+
+    <!-- HEADER -->
+    <header class="top row between">
+      <div class="brand">
+        <i>ϟ</i> ELECTRO QUEST
+      </div>
+
+      <div class="row">
+        <span class="chip">
+          🔥 <b id="tS">0</b>
+        </span>
+
+        <span class="chip">
+          ⭐ <b id="tX">0</b>
+        </span>
+      </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main id="view" class="view"></main>
+
+    <!-- NAVIGASI -->
+    <nav class="nav" aria-label="Menu utama">
+
+      <button data-go="home">
+        <span>🏠</span>
+        Beranda
+      </button>
+
+      <button data-go="belajar">
+        <span>📚</span>
+        Belajar
+      </button>
+
+      <button data-go="arena" class="fab">
+        <span>🎮</span>
+        Arena
+      </button>
+
+      <button data-go="hadiah">
+        <span>🏅</span>
+        Hadiah
+      </button>
+
+      <button data-go="profil">
+        <span>👤</span>
+        Profil
+      </button>
+
+    </nav>
+  </div>
+
+  <!-- OVERLAY -->
+  <div id="ov" class="ov" hidden></div>
+
+  <!-- PLATFORMER GAME -->
+  <div id="platformerOverlay" class="platformer-overlay" hidden>
+
+    <div class="platformer-frame-wrap">
+
+      <button
+        id="closePlatformer"
+        class="platformer-close"
+        type="button"
+        aria-label="Tutup petualangan platformer">
+        ✕ Tutup Arena Petualangan
+      </button>
+
+      <iframe
+        id="platformerFrame"
+        title="Petualangan Listrik Dinamis - Platformer"
+        src="platformer/index.html"
+        loading="lazy"
+        allow="fullscreen; autoplay">
+      </iframe>
+
+    </div>
+  </div>
+
+  <!-- NOTIFIKASI -->
+  <div id="toast" aria-live="polite"></div>
+
+  <!-- JAVASCRIPT -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/games.js"></script>
+
+</body>
+</html>
