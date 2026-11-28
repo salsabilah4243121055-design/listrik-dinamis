@@ -1,0 +1,18 @@
+{
+  "name": "ELECTRO QUEST",
+  "short_name": "ElectroQuest",
+  "description": "Portal pembelajaran listrik dinamis dengan materi, gamifikasi, arena mini-game, dan mode platformer.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f5ff",
+  "theme_color": "#5b4bff",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
